@@ -245,3 +245,26 @@ html[data-theme-setting="light"] {
     display: block;
   }
 }
+
+// Local fix (CV, phones): stack the date/location column above the entry text
+// so wide badges such as "2024 - PRESENT" never overlap the content.
+@media (max-width: 576px) {
+  .cv .list-group-item > .row {
+    flex-direction: column;
+  }
+  .cv .list-group-item > .row > [class*="col-"]:first-child,
+  .cv .list-group-item > .row > [class*="col-"]:last-child {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 100%;
+    padding-right: 15px;
+    text-align: left !important;
+  }
+  .cv .list-group-item > .row > [class*="col-"]:first-child table {
+    margin-bottom: 0.25rem;
+  }
+  .cv .list-group-item > .row > [class*="col-"]:last-child .ml-1,
+  .cv .list-group-item > .row > [class*="col-"]:last-child [class*="ml-md-"] {
+    margin-left: 0 !important;
+  }
+}
