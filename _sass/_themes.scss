@@ -231,3 +231,17 @@ html[data-theme-setting="light"] {
   max-width: none;
   min-width: 0;
 }
+
+// Local fix (about page): on narrow screens the profile column is full width,
+// which blew the small profile photo up to the screen width. Cap its size.
+@media (max-width: 576px) {
+  .profile {
+    text-align: center;
+  }
+  .profile img {
+    width: 180px;
+    max-width: 60%;
+    margin: 0 auto;
+    display: block;
+  }
+}

@@ -7,11 +7,11 @@ overrides:
     upstream_path: _layouts/about.liquid
     upstream_sha256: 2c28eb83b71fe65f252202c11f0b4a19a9b6f1faccdc870b4f91c4ea51d0c6f1
     local_sha256: 19790461ab5582db197b0523321163b881f642fb1df37e234a2efe8271b3b2b4
-    acknowledged_at: "2026-12-02"
+    acknowledged_at: '2026-12-02'
   _sass/_themes.scss:
     owner: al_folio_core
     gem_version: 1.0.15
     upstream_path: _sass/_themes.scss
     upstream_sha256: b581e43dcfbf21c14f388e2b585474c886fad62f6b5a0444f7832e7f69745f1f
-    local_sha256: afa5e3e3d46f23e0ce3272c72ecd7812fb0c95d21c9a3b53295a9b2fd0aa982a
-    acknowledged_at: "2026-12-02"
+    local_sha256: 115169dac4766715b02c8b764f37bbfcc287595f0da9475bee7c96a5d1f27e78
+    acknowledged_at: '2026-12-02'
