@@ -201,3 +201,6 @@ cv:
     Languages:
       - name: Korean
         summary: Native speaker
+
+      - name: English
+        summary: Fluent
