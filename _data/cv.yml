@@ -27,14 +27,14 @@ cv:
       - institution: Dongguk University
         location: Republic of Korea
         area: Cyber Investigation
-        studyType: M.S.
+        studyType: M.A.
         start_date: 2022-09
         end_date: 2024-02
 
       - institution: Dongguk University
         location: Republic of Korea
         area: Criminology, Industrial Security
-        studyType: B.S.
+        studyType: B.A.
         start_date: 2019-03
         end_date: 2022-08
 

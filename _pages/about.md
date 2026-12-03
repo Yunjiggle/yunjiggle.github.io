@@ -30,7 +30,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. candidate in Forensic Science (Digital Forensics) at Sungkyunkwan University. I received my M.S. in Cyber Investigation and my B.S. in Criminology and Industrial Security from Dongguk University.
+I am a Ph.D. candidate in Forensic Science (Digital Forensics) at Sungkyunkwan University. I received my M.A. in Cyber Investigation and my B.A. in Criminology and Industrial Security from Dongguk University.
 
 My research focuses on **digital forensics for emerging technologies** and on building trustworthy processes for handling digital evidence. Current topics include:
 
